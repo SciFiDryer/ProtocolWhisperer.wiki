@@ -10,5 +10,5 @@ The data will be updated when the bridge retrieves data. The rest interval contr
 ### Basic data logging with SQLite
 
 * Set up a [data source](https://github.com/SciFiDryer/ProtocolWhisperer/wiki/Data-Sources)
-* Download the SQLite JDBC connector and move the jar file to the plugins folder
+* Download the [SQLite JDBC connector](https://github.com/xerial/sqlite-jdbc/releases) and move the jar file to the plugins folder
 * Set up a datalog with the data source tag
