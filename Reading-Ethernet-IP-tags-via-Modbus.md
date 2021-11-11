@@ -3,6 +3,7 @@ ProtocolWhisperer allows bridging of Ethernet/IP tags to Modbus registers. This 
 ### Setting up a Modbus Slave bridge with 1 tag
 
 * Go to data sources and select the "CIP Read Tag" driver. Click Add.
+![](https://github.com/SciFiDryer/ProtocolWhisperer/blob/master/docs/datasource1.png)
 * Click configure next to the driver you just created.
 * Add the IP address and slot number of the Ethernet/IP device.
 * Click add tag.
