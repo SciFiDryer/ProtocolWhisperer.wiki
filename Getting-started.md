@@ -2,7 +2,7 @@ ProtocolWhisperer organizes data points into tags. Tags are named in data source
 
 ### Basic Modbus TCP to Ethernet/IP bridge
 * Set up a modbus [data source](https://github.com/SciFiDryer/ProtocolWhisperer/wiki/Data-Sources)
-* Set up an Ethernet/IP (CIP) data destination
+* Set up an Ethernet/IP (CIP) [data destination](https://github.com/SciFiDryer/ProtocolWhisperer/wiki/Data-destinations)
 * Start the bridge
 
 The data will be updated when the bridge retrieves data. The rest interval controls how often data points are retrieved.
