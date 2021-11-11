@@ -1,0 +1,20 @@
+ProtocolWhisperer allows bridging of Ethernet/IP tags to Modbus registers. This is useful for sending Allen-Bradley data to Modbus capable devices without purchasing additional hardware.
+
+### Setting up a Modbus Slave bridge with 1 tag
+
+* Go to data sources and select the "CIP Read Tag" driver. Click Add.
+* Click configure next to the driver you just created.
+* Add the IP address and slot number of the Ethernet/IP device.
+* Click add tag.
+* The CIP Tag is the tag in the Ethernet/IP device. The Tag is the ProtocolWhisperer tag assignment. They can be the same.
+* Click OK
+* Go to data destinations.
+* Select "To Modbus Master" as the driver and click add.
+* Click configure next to the driver you just created.
+* Set the node ID and port of the Modbus slave to be created.
+* Click add tag.
+* Select the tag that was created in data sources to link to.
+* Enter the register group, register number, and data type.
+* Click OK.
+* Go to general and click start bridge
+* The data from the Ethernet/IP device is now accessible over Modbus.
