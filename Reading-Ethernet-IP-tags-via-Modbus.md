@@ -5,6 +5,7 @@ ProtocolWhisperer allows bridging of Ethernet/IP tags to Modbus registers. This 
 * Go to data sources and select the "CIP Read Tag" driver. Click Add.
 ![](https://github.com/SciFiDryer/ProtocolWhisperer/blob/master/docs/datasource1.png)
 * Click configure next to the driver you just created.
+![](https://github.com/SciFiDryer/ProtocolWhisperer/blob/master/docs/datasource2.png)
 * Add the IP address and slot number of the Ethernet/IP device.
 * Click add tag.
 * The CIP Tag is the tag in the Ethernet/IP device. The Tag is the ProtocolWhisperer tag assignment. They can be the same.
