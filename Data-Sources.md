@@ -1,0 +1,1 @@
+Data sources are organized into tags. To set up a new data source, select the protocol that the datapoint is accessible in and click add. This adds a protocol driver to your configuration. To add individual data points, click on configure next to your data driver. Tag is the name of the datapoint within ProtocolWhisperer. Other options will depend of the protocol.
