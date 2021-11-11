@@ -1,7 +1,7 @@
 ProtocolWhisperer organizes data points into tags. Tags are named in data sources. Tags can be monitored, converted to other protocols, logged, or all of the above.
 
 ### Basic Modbus TCP to Ethernet/IP bridge
-* Set up a modbus data source
+* Set up a modbus [data source](https://github.com/SciFiDryer/ProtocolWhisperer/wiki/Data-Sources)
 * Set up an Ethernet/IP (CIP) data destination
 * Start the bridge
 
